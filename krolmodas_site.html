@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>K’rolModas - Loja de Roupas</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fffaf1;
+      color: #333;
+    }
+
+    /* FLORES NAS BORDAS */
+    body:before, body:after {
+      content: "";
+      position: fixed;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      background-repeat: no-repeat;
+      background-position: top left, bottom right;
+      opacity: 0.18;
+      z-index: 1;
+    }
+
+    body:before {
+      background-image: url('https://pngimg.com/uploads/white_flower/white_flower_PNG126.png');
+      background-size: 280px;
+      left: 0;
+      top: 0;
+    }
+
+    body:after {
+      background-image: url('https://pngimg.com/uploads/white_flower/white_flower_PNG137.png');
+      background-size: 260px;
+      right: 0;
+      bottom: 0;
+    }
+
+    header {
+      background: #fff3d9;
+      padding: 25px;
+      text-align: center;
+      border-bottom: 2px solid #ead6a4;
+      position: relative;
+      z-index: 2;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      letter-spacing: 2px;
+    }
+
+    .container {
+      padding: 40px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .product {
+      background: white;
+      border: 1px solid #f0e2c2;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+      transition: 0.3s;
+    }
+
+    .product:hover {
+      transform: scale(1.03);
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .product h3 {
+      margin-top: 10px;
+    }
+
+    .cart-button {
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #ffe9bd;
+      border: none;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: 0.2s;
+    }
+
+    .cart-button:hover {
+      background: #f7dba0;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      padding: 20px;
+      background: #fff3d9;
+      border-top: 2px solid #ead6a4;
+      position: relative;
+      z-index: 2;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>K’rolModas</h1>
+    <p>Elegância leve, moderna e delicada como flores.</p>
+  </header>
+
+  <div class="container">
+    <h2>Produtos em Destaque</h2>
+    <div class="products">
+
+      <div class="product">
+        <img src="https://i.imgur.com/aYcZL2R.jpeg" alt="Vestido Floral" />
+        <h3>Vestido Floral Branco</h3>
+        <p>R$ 129,90</p>
+        <button class="cart-button">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="product">
+        <img src="https://i.imgur.com/po2FJHD.jpeg" alt="Blusa Casual" />
+        <h3>Blusa Casual Bege</h3>
+        <p>R$ 79,90</p>
+        <button class="cart-button">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="product">
+        <img src="https://i.imgur.com/7Sik0TI.jpeg" alt="Calça Feminina" />
+        <h3>Calça Feminina Confort</h3>
+        <p>R$ 149,90</p>
+        <button class="cart-button">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="product">
+        <img src="https://i.imgur.com/Gj8vRoO.jpeg" alt="Saia Elegante" />
+        <h3>Saia Elegante Creme</h3>
+        <p>R$ 99,90</p>
+        <button class="cart-button">Adicionar ao carrinho</button>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>K’rolModas © 2025 – Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
